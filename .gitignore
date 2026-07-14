@@ -1,0 +1,6 @@
+node_modules/
+__pycache__/
+.cursor/
+temp.txt
+Untitled
+.DS_Store

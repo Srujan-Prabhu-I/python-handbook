@@ -1,0 +1,39 @@
+flowchart LR
+    classDef default fill:#161b22,color:#e2e8f0,stroke:#3b82f6,stroke-width:2px;
+    classDef obj fill:#9467bd,color:white,stroke:#fff;
+    classDef frame fill:#2d3748,color:white,stroke:#fff;
+
+    subgraph CallStack["Call Stack (LIFO)"]
+        direction TB
+        subgraph Frame3["Frame 3: inner_func"]
+            direction TB
+            result["result"]
+            temp["temp"]
+        end
+        subgraph Frame2["Frame 2: outer_func"]
+            direction TB
+            data["data"]
+            count["count"]
+        end
+        subgraph Frame1["Frame 1: main / module"]
+            direction TB
+            x["x"]
+            my_list["my_list"]
+        end
+    end
+
+    subgraph HeapMemory["Heap Memory (Managed by GC)"]
+        direction TB
+        int42["int object: 42"]:::obj
+        strHello["str object: 'hello'"]:::obj
+        list123["list object: [1, 2, 3]"]:::obj
+        int10["int object: 10"]:::obj
+        dictA["dict object: {'a': 1}"]:::obj
+    end
+
+    result --> int42
+    temp --> strHello
+    data --> list123
+    my_list --> list123
+    count --> int10
+    x --> dictA

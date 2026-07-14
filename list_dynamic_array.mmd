@@ -1,0 +1,43 @@
+flowchart LR
+    %% Theme
+    classDef used fill:#1f77b4,color:white,stroke:#fff;
+    classDef empty fill:#4a5568,color:white,stroke:#fff;
+    classDef obj fill:#9467bd,color:white,stroke:#fff;
+    classDef default fill:#161b22,color:#e2e8f0,stroke:#3b82f6,stroke-width:2px;
+
+    subgraph PyListObject["PyListObject"]
+        direction TB
+        ob_item["ob_item (pointer)"]
+        ob_size["ob_size: 5"]
+        allocated["allocated: 8"]
+    end
+    
+    subgraph DynamicArray["Dynamic Array"]
+        direction LR
+        slot0["[0]"]
+        slot1["[1]"]
+        slot2["[2]"]
+        slot3["[3]"]
+        slot4["[4]"]
+        slot5["[5]"]
+        slot6["[6]"]
+        slot7["[7]"]
+    end
+    
+    ob_item --> slot0
+    
+    int10["int 10"]
+    int20["int 20"]
+    int30["int 30"]
+    int40["int 40"]
+    int50["int 50"]
+    
+    slot0 --> int10
+    slot1 --> int20
+    slot2 --> int30
+    slot3 --> int40
+    slot4 --> int50
+    
+    class slot0,slot1,slot2,slot3,slot4 used;
+    class slot5,slot6,slot7 empty;
+    class int10,int20,int30,int40,int50 obj;

@@ -1,0 +1,37 @@
+flowchart LR
+    %% Theme
+    classDef keybox fill:#1f77b4,color:white,stroke:#fff;
+    classDef valbox fill:#d97706,color:white,stroke:#fff;
+    classDef default fill:#161b22,color:#e2e8f0,stroke:#3b82f6,stroke-width:2px;
+
+    subgraph HashTable["Hash Table (Open Addressing)"]
+        direction TB
+        idx0["0: empty"]
+        idx1["1: [hash | key_ptr | value_ptr]"]
+        idx2["2: empty"]
+        idx3["3: [hash | key_ptr | value_ptr]"]
+        idx4["4: empty"]
+        idx5["5: [hash | key_ptr | value_ptr]"]
+        idx6["6: empty"]
+        idx7["7: empty"]
+    end
+
+    k_name["name"]
+    k_age["age"]
+    k_city["city"]
+
+    v_Alice["Alice"]
+    v_30["30"]
+    v_NYC["NYC"]
+
+    idx1 -->|key_ptr| k_name
+    idx1 -->|value_ptr| v_Alice
+
+    idx3 -->|key_ptr| k_age
+    idx3 -->|value_ptr| v_30
+
+    idx5 -->|key_ptr| k_city
+    idx5 -->|value_ptr| v_NYC
+    
+    class k_name,k_age,k_city keybox;
+    class v_Alice,v_30,v_NYC valbox;
