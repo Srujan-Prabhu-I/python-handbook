@@ -1,4 +1,6 @@
-# Python Mastery Handbook
+# Python Handbook
+
+Python from zero, with a data engineering focus. 26 parts, for Python 3.12 and later.
 
 **Version:** 2.0 (final) · **June 2026**  
 **26 parts (0–25)** · **~12,000 lines** · **Python 3.12+**
@@ -10,7 +12,7 @@ Your **single path from zero programming knowledge** to **strong intermediate Py
 | You are… | Open this |
 |----------|-----------|
 | **Starting from zero** | [Part 0](part_00_before_python.md) → Part 1 |
-| **Finished Parts 1–6** (you) | **[START_HERE.md](START_HERE.md)** → [Part 7](part_07_collections_data_structures.md) |
+| **Finished Parts 1–6** | **[START_HERE.md](START_HERE.md)** → [Part 7](part_07_collections_data_structures.md) |
 | **Reviewing for interviews** | [Part 25](part_25_final_master_revision.md) + [Part 24](part_24_common_mistakes.md) |
 
 ---
